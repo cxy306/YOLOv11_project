@@ -1,0 +1,22 @@
+# 虚拟环境与依赖
+venv/
+env/
+*.egg-info/
+dist/
+build/
+*.pyc
+__pycache__/
+
+# 权重与数据
+weights/
+runs/
+datasets/
+*.pt
+*.pth
+
+# 系统与IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
